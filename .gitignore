@@ -1,0 +1,48 @@
+# Secretos y entorno local
+.env
+.env.*
+!.env.example
+
+# Todos los .ini (config local de caja, etc.)
+*.ini
+
+# Base de datos y logs locales
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+errores_pos.log
+registro_sincronizacion.txt
+onboarding_debug.log
+respaldos/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# IDE / OS
+.idea/
+.vscode/
+Thumbs.db
+
+# Build / instalador local
+build/
+dist/
+
+# Scripts de actualización generados en runtime
+_dinv_apply_update.bat
+actualizador.bat
+
+# --- Solo repositorio «D.INV Caja» (instalable en clientes) ---
+# App web / API móvil: otro despliegue; no forma parte del .exe de escritorio
+POS_Nube/
+
+# Herramientas de administración de BD / auditoría (no van en el instalador comercial)
+control_maestro.py
+auditor_estructura.py
+
+# Scripts SQL de operaciones en Cloud SQL (referencia; la caja no los ejecuta)
+sql/
